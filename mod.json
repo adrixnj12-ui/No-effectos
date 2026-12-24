@@ -1,0 +1,14 @@
+{
+  "geode": "6.0.0",
+  "gd": { "android": "2.2091" },
+  "id": "adrixnj12-ui.sin-efectos",
+  "name": "Sin Efectos",
+  "version": "v1.0.1",
+  "developer": "adrixnj12-ui",
+  "description": "Quita el glow, las particulas y el pulso de orbes y pads.",
+  "settings": {
+    "no-glow": { "type": "bool", "name": "Quitar glow", "default": true },
+    "no-particles": { "type": "bool", "name": "Quitar particulas", "default": true },
+    "no-pulse": { "type": "bool", "name": "Orbes y pads sin moverse con la musica", "default": true }
+  }
+}
