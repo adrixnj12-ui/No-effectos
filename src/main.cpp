@@ -2,6 +2,7 @@
 #include <Geode/modify/PlayLayer.hpp>
 #include <Geode/modify/CCParticleSystemQuad.hpp>
 #include <Geode/modify/CCParticleBatchNode.hpp>
+#include <Geode/modify/CCCircleWave.hpp>
 
 using namespace geode::prelude;
 
@@ -36,5 +37,11 @@ class $modify(CCParticleSystemQuad) {
 class $modify(CCParticleBatchNode) {
     void draw() {
         if (!enabled("no-particles")) CCParticleBatchNode::draw();
+    }
+};
+
+class $modify(CCCircleWave) {
+    void draw() {
+        if (!enabled("no-circles")) CCCircleWave::draw();
     }
 };
